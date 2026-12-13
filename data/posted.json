@@ -498,5 +498,12 @@
   "status": "posted",
   "fb_id": "1178370031394180",
   "comment_id": "1178370031394180_1952255605743273"
+ },
+ {
+  "drive_id": "1ihnANQ7HST2mM6ZMXZwLjP2hYCwpMJ5C",
+  "name": "Anons_Modro_Band_Vertical (2).mp4",
+  "at": "2026-12-13T23:04+00:00",
+  "status": "failed",
+  "error": "GET 1191876440483371: Unsupported get request. Object with ID '1191876440483371' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
  }
 ]
